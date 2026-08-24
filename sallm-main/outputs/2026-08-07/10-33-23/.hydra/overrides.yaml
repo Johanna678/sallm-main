@@ -1,0 +1,3 @@
+- eval.eval_model.checkpoint=anrilombard/mzansilm-125m
+- eval.eval_model.device=cpu
+- eval.evaluation.generation_tasks.0.max_samples_per_lang=3
